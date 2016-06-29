@@ -12,6 +12,7 @@ $ git clone git@github.com:MIR24/backend-server.git
 $ cd backend-server/
 $ git checkout develop
 $ cp .env.example .env
-$ sudo docker run -p 9999:80 -v "$PWD":/var/www/html -itd --link mir24-postgres --name=backend-server barantaran/php7-tuned:dev
+$ sudo docker run -p 8080:80 -v "$PWD":/var/www/html -itd --link mir24-postgres --name=backend-server barantaran/php7-tuned:dev
 $ sudo docker exec -i -t backend-server sh /var/www/html/deploy-dev-only.sh
 ```
+Now you should have backend-server installation on http://localhost:8080.
