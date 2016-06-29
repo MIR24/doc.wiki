@@ -1,4 +1,4 @@
-We'er going to deploy backend-server with docker in Linux, with app folder as docker outer data-volume and database running in a separate data-container.  
+We're going to deploy backend-server with docker in Linux, with app folder as docker outer data-volume and database running in a separate data-container.  
 
 First, run postgre SQL in container:
 ```
