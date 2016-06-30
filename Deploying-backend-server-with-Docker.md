@@ -16,3 +16,8 @@ $ sudo docker run -p 8080:80 -v "$PWD":/var/www/html -itd --link mir24-postgres 
 $ sudo docker exec -i -t backend-server sh /var/www/html/deploy-dev-only.sh
 ```
 Now you should have backend-server installation on http://localhost:8080.
+
+You can connect to database via psql:
+```
+$ docker run -it --rm --link mir24-postgres:postgres postgres psql -h postgres -U postgres
+```
