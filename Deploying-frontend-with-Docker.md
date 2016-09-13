@@ -10,8 +10,11 @@ Then start container from application root directory with data-container attache
 $ cd /home
 $ git clone git@github.com:MIR24/frontend-server.git
 $ cd frontend-server/
-$ git clone git@github.com:MIR24/database.git
 $ git checkout develop
+$ git clone git@github.com:MIR24/database.git
+$ cd database/
+$ git checkout develop
+$ cd ..
 $ cp .env.example .env
 $ sudo docker run -p 8080:80 -v "$PWD":/var/www/html -itd --link mir24-postgres --name=frontend-server barantaran/php7-tuned:dev
 $ sudo docker exec -i -t frontend-server sh /var/www/html/deploy.sh
